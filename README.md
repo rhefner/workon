@@ -2,6 +2,8 @@
 
 A Go CLI and [Bubble Tea](https://github.com/charmbracelet/bubbletea) TUI for managing Git worktrees cleanly: spin up sibling worktrees per branch/ticket, switch directories seamlessly via a shell wrapper, organize repos into a `repo/<branch>` layout, and prune merged/stale branches whose upstreams are gone.
 
+> Extracted from my private Nix dotfiles, where it has been in daily use, into a standalone public repository.
+
 ## Features
 
 - **Fast worktree creation & switching:** `workon <slug>` creates or switches into a sibling worktree for `<prefix>/<slug>`
